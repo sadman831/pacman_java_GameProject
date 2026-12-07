@@ -34,9 +34,3 @@ pacman_java_GameProject/
 ├── README.md
 └── .gitignore
 
-
-## Development Status
-
-Currently in the initial setup stage.
-
-More features and documentation will be added as development progresses.
