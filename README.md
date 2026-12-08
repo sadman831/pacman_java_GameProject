@@ -28,9 +28,47 @@ The project aims to demonstrate the following OOP concepts:
 ## Project Structure
 
 pacman_java_GameProject/
+│
 ├── src/
+│   └── pacman/
+│       │
+│       ├── main/
+│       │   └── Main.java
+│       │
+│       ├── window/
+│       │   └── GameWindow.java
+│       │
+│       ├── character/
+│       │   ├── GameCharacter.java
+│       │   └── Movable.java
+│       │
+│       ├── pacman/
+│       │   └── Pacman.java
+│       │
+│       ├── ghost/
+│       │   └── Ghost.java
+│       │
+│       ├── maze/
+│       │   └── Maze.java
+│       │
+│       ├── collision/
+│       │   └── CollisionManager.java
+│       │
+│       ├── score/
+│       │   └── ScoreManager.java
+│       │
+│       ├── input/
+│       │   └── KeyboardController.java
+│       │
+│       ├── rendering/
+│       │   └── GameRenderer.java
+│       │
+│       └── game/
+│           └── GameManager.java
+│
 ├── assets/
 │   └── images/
+│
 ├── README.md
-└── .gitignore
-
+├── .gitignore
+└── LICENSE
