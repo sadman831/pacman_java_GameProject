@@ -4,6 +4,7 @@ public class ScoreManager {
 
     private int score = 0;
     private int lives = 3;
+    private int highScore = 0;
 
     public int getScore() {
         return score;
@@ -13,12 +14,24 @@ public class ScoreManager {
         return lives;
     }
 
+    public int getHighScore() {
+        return highScore;
+    }
+
     public void addSmallDot() {
         score += 10;
+
+        if (score > highScore) {
+            highScore = score;
+        }
     }
 
     public void addPowerDot() {
         score += 50;
+
+        if (score > highScore) {
+            highScore = score;
+        }
     }
 
     public void loseLife() {

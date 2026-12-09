@@ -16,7 +16,9 @@ public class KeyboardController {
         bind(panel, game, "LEFT", 0, -1);
         bind(panel, game, "RIGHT", 0, 1);
 
-        panel.getInputMap(JComponent.WHEN_IN_FOCUSED_WINDOW).put(
+        panel.getInputMap(JComponent.WHEN_IN_FOCUSED_WINDOW
+            
+        ).put(
                 KeyStroke.getKeyStroke(KeyEvent.VK_ENTER, 0), "restart");
         panel.getActionMap().put("restart", new AbstractAction() {
             @Override

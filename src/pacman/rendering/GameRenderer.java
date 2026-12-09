@@ -10,9 +10,8 @@ import java.util.List;
 
 public class GameRenderer {
 
-    public void draw(Graphics2D g, Maze maze,
-            List<? extends GameCharacter> characters, ScoreManager score, int tick,
-            boolean gameOver, boolean won) {
+    public void draw(Graphics2D g, Maze maze, List<? extends GameCharacter> characters, ScoreManager score, int tick,
+        boolean gameOver, boolean won) {
 
         g.setColor(Color.BLACK);
         g.fillRect(0, 0, Maze.WIDTH, Maze.HEIGHT + 55);
@@ -36,7 +35,7 @@ public class GameRenderer {
                 if (cell == '#') {
                     g.setColor(new Color(30, 70, 220));
                     g.fillRoundRect(x + 1, y + 1,
-                            Maze.TILE - 2, Maze.TILE - 2, 6, 6);
+                            Maze.TILE - 2, Maze.TILE - 2, 8, 8);
                 } else if (cell == '.' || cell == 'o') {
                     g.setColor(cell == '.' ? Color.WHITE : Color.ORANGE);
                     int diameter = cell == '.' ? 4 : 10;
@@ -60,6 +59,7 @@ public class GameRenderer {
         g.setFont(new Font("Arial", Font.BOLD, 15));
         g.drawString("Score: " + score.getScore(), 10, Maze.HEIGHT + 22);
         g.drawString("Lives: " + score.getLives(), 150, Maze.HEIGHT + 22);
+        g.drawString("High Score: " + score.getHighScore(),280, Maze.HEIGHT + 22);
 
         g.setFont(new Font("Arial", Font.PLAIN, 11));
         g.drawString("Arrow Keys: Move", 10, Maze.HEIGHT + 43);

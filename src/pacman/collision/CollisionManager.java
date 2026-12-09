@@ -16,6 +16,11 @@ public class CollisionManager {
     }
 
     public boolean hitsWall(Maze maze, int row, int col) {
-        return !maze.walkable(row, col);
+        if (maze.walkable(row, col) == false) {
+            return true;
+        } 
+        else {
+            return false;
+        }
     }
 }

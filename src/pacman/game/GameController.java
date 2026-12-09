@@ -43,7 +43,7 @@ public class GameController extends JPanel implements ActionListener {
         createGhosts();
         new KeyboardController(this, this);
 
-        timer = new Timer(150, this);
+        timer = new Timer(250, this);
         timer.start();
     }
 
@@ -62,9 +62,11 @@ public class GameController extends JPanel implements ActionListener {
         pacman.reset();
         maze.reset();
         createGhosts();
+
         gameOver = false;
         won = false;
         tick = 0;
+
         timer.start();
         repaint();
     }
@@ -110,8 +112,10 @@ public class GameController extends JPanel implements ActionListener {
             moveGhosts();
         }
 
-        if (collisions.hitsCharacter(pacman.getRow(), pacman.getCol(), ghosts)) {
-            score.loseLife();
+        if (collisions.hitsCharacter(
+            pacman.getRow(), pacman.getCol(), ghosts)) {
+ 
+                score.loseLife();
 
             if (score.getLives() <= 0) {
                 gameOver = true;
